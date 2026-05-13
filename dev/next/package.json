@@ -10,7 +10,7 @@
     },
     "dependencies": {
         "framer-motion": "^11.11.18",
-        "next": "14.x",
+        "next": "16.x",
         "react": "^18.3.1",
         "react-dom": "^18.3.1"
     }
